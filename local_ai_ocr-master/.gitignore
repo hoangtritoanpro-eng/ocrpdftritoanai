@@ -1,0 +1,11 @@
+/bin/.wget-hsts
+/models/
+/ollama/
+/python/
+__pycache__/
+/test/
+/*.zip
+/get-pip.py
+/sha256sum.txt
+/TODO
+/.vscode/

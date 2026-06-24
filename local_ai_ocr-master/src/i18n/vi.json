@@ -1,0 +1,70 @@
+{
+    "btn_about": "Giới thiệu",
+    "about_title": "Giới thiệu phần mềm",
+    "about_text": "<center><img src='{}' width='64' height='64'><br><b>Local AI OCR</b></center><b>Phiên bản:</b> {}<br><b>Tác giả:</b> {}",
+    "btn_about_git": "GitHub",
+
+    "btn_settings": "Cài đặt",
+    "dlg_settings_title": "Cài đặt",
+    "dlg_settings_warning": "<b>Đừng đụng vào mấy cái này!<br>(trừ khi bạn biết mình đang làm gì)</b>",
+    "dlg_settings_restore": "Khôi phục Mặc định",
+    "dlg_settings_apply": "Áp dụng",
+    "dlg_settings_cancel": "Hủy",
+    "dlg_settings_error": "<b>Lỗi:</b> Giá trị không hợp lệ!<br><br><b>IP Address:</b> Chỉ cho phép chữ cái, số, '/', '.', '-', và ':' (<b>không được</b> kết thúc bằng ':')<br><b>Port:</b> Trong phạm vi 1 - 65535<br><b>AI Model:</b> Chỉ cho phép chữ cái, số, ':', '-', và '_'",
+
+    "btn_unload": "Xả Model AI",
+
+    "btn_add_img": "Thêm ảnh",
+    "btn_add_pdf": "Thêm PDF",
+    "btn_clear": "Xóa Hàng chờ",
+
+    "drop_overlay_text": "Thả tệp tin ở đây",
+    "drop_invalid_files": "<b>Lưu ý:</b> Một số tệp được kéo và thả đã bị bỏ qua (định dạng không hỗ trợ)",
+    "drop_order_disclaimer": "<b>Lưu ý:</b> Thứ tự của các tệp sau khi kéo và thả có thể bị mất (do giới hạn phần mềm). <br>Vui lòng kiểm tra lại thứ tự tệp tin trong Hàng chờ xử lý.",
+
+    "lbl_queue": "Hàng chờ xử lý:",
+
+    "group_settings": "Cài đặt",
+    "lbl_print_headers": "In Trạng thái xử lý trong Kết quả:",
+    "btn_toggle_headers_on": "Bật",
+    "btn_toggle_headers_off": "Tắt",
+    "lbl_prompt": "Chọn chế độ:",
+    "prompt_labels": {
+        "p_markdown": "Tài liệu Markdown (giữ định dạng)",
+        "p_freeocr": "OCR Tự do (Free OCR)",
+        "p_ocr": "OCR Tiêu chuẩn"
+    },
+
+    "btn_run_ready": "Bắt đầu xử lý ({})",
+    "btn_run": "Bắt đầu xử lý",
+    "btn_stop": "DỪNG LẠI",
+
+    "tab_raw": "Kết quả thô",
+    "tab_fancy": "Kết quả đẹp",
+    "lbl_proofread": "Vui lòng kiểm tra lại kết quả, đặc biệt khi có thông tin quan trọng.",
+    "btn_copy": "Sao chép \"{}\"",
+
+    "title_info": "Thông báo",
+    "title_done": "Hoàn tất",
+    "title_error": "Lỗi",
+    "title_disclaimer": "Lưu ý",
+
+    "msg_started": "Đang xử lý: {}",
+    "msg_stopped": "Đã được dừng lại bởi người dùng.",
+    "msg_elapsed": "{}: Hoàn thành trong {:.2f}s",
+    "msg_done": "Hoàn tất xử lý.",
+    "msg_total": "Tổng thời gian: {:.2f}s",
+    "msg_model_unloaded": "Đã giải phóng Model AI khỏi bộ nhớ.",
+    "msg_model_not_loaded": "Model AI hiện không có trong bộ nhớ.",
+
+    "msg_connection_error": "<b>Lỗi:</b> Không thể kết nối tới Ollama tại '{}'<br>Bạn nhập đúng <b>IP Address</b> và <b>Port</b> không thế?",
+    "msg_model_missing": "<b>Lỗi:</b> Không thể tìm thấy Model AI: '{}'<br>Bạn nhập đúng <b>Model</b> chưa?",
+
+    "msg_loop_disclaimer": "<b>Lưu ý:</b> Vì giới hạn kỹ thuật, AI OCR <b>có thể bị kẹt</b> trong vòng lặp vô hạn.<br>Nếu chuyện đó xảy ra, hãy nhấn <b>DỪNG LẠI</b>.",
+
+    "dlg_page_range_title": "Chọn Phạm vi Trang",
+    "dlg_page_range_msg": "Tập tin: {}<br>Tổng số trang: {}<br><br>Chọn trang cần nhập:",
+    "dlg_page_range_start": "Từ trang:",
+    "dlg_page_range_end": "Đến trang:",
+    "dlg_page_range_error": "<b>Lỗi:</b> Trang bắt đầu không thể lớn hơn trang kết thúc."
+}
